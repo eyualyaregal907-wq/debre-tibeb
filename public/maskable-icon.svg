@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b1e1e"/>
+      <stop offset="100%" stop-color="#6e1414"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0bd52"/>
+      <stop offset="100%" stop-color="#b5882a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="10" stroke-opacity="0.55"/>
+  <g fill="url(#gold)" stroke="url(#gold)" stroke-width="2">
+    <!-- vertical bar -->
+    <rect x="236" y="104" width="40" height="304" rx="10"/>
+    <!-- horizontal bar -->
+    <rect x="140" y="200" width="232" height="40" rx="10" transform="translate(0 16)"/>
+    <!-- diagonal flourishes (latticed Ethiopian cross feel) -->
+    <g stroke-width="14" stroke-linecap="round" fill="none">
+      <path d="M256 132 L210 178 M256 132 L302 178"/>
+      <path d="M256 392 L210 346 M256 392 L302 346"/>
+      <path d="M150 256 L196 210 M150 256 L196 302"/>
+      <path d="M362 256 L316 210 M362 256 L316 302"/>
+    </g>
+    <circle cx="256" cy="256" r="26" fill="#6e1414" stroke="url(#gold)" stroke-width="12"/>
+  </g>
+</svg>
