@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Ethiopian Orthodox Tewahedo palette: deep red, gold, cream/white */
+  --color-qred-50: #fbeded;
+  --color-qred-100: #f4d2d2;
+  --color-qred-200: #e6a3a3;
+  --color-qred-300: #d57272;
+  --color-qred-400: #b94545;
+  --color-qred-500: #8b1e1e;
+  --color-qred-600: #6e1414;
+  --color-qred-700: #571010;
+  --color-qred-800: #3f0b0b;
+  --color-qred-900: #2c0808;
+
+  --color-gold-50: #fbf6e6;
+  --color-gold-100: #f5e9c2;
+  --color-gold-200: #ecd58a;
+  --color-gold-300: #e0bd52;
+  --color-gold-400: #cda43a;
+  --color-gold-500: #b5882a;
+  --color-gold-600: #8f6a1f;
+  --color-gold-700: #6b4f17;
+  --color-gold-800: #483410;
+  --color-gold-900: #2c1f0a;
+
+  --color-cream-50: #fdfbf4;
+  --color-cream-100: #fbf7ec;
+  --color-cream-200: #f4ecd7;
+  --color-cream-300: #ebddbd;
+  --color-ink: #2a1a12;
+  --color-ink-soft: #5b4a40;
+
+  --font-serif: 'Noto Serif Ethiopic', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream-100);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  /* subtle woven/cross motif background */
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(143, 106, 31, 0.06) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+h1,
+h2,
+h3,
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Decorative top band reminiscent of liturgical textiles */
+.liturgical-band {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-qred-600) 0px,
+    var(--color-qred-600) 14px,
+    var(--color-gold-400) 14px,
+    var(--color-gold-400) 18px,
+    var(--color-cream-100) 18px,
+    var(--color-cream-100) 22px,
+    var(--color-gold-400) 22px,
+    var(--color-gold-400) 26px
+  );
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid var(--color-cream-300);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(42, 26, 18, 0.04), 0 8px 24px -16px rgba(42, 26, 18, 0.2);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease both;
+}
+
+/* Hide scrollbars on horizontal scrollers but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
